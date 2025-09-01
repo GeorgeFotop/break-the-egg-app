@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1.MainPage"
+             BackgroundColor="{AppThemeBinding Light=White, Dark=Black}">
+
+    <Grid RowDefinitions="Auto,*,Auto" Padding="20">
+        <!-- Title -->
+        <Label Text="Break the Egg!"
+               FontSize="32"
+               HorizontalOptions="Center"
+               Margin="0,20,0,0"/>
+
+        <!-- Egg Screen -->
+        <Grid Grid.Row="1" VerticalOptions="Center">
+            <Image x:Name="EggImage"
+                   Source="egg_normal.png"
+                   HeightRequest="300"
+                   WidthRequest="300"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center">
+                <Image.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnEggTapped"/>
+                </Image.GestureRecognizers>
+            </Image>
+        </Grid>
+
+        <!-- Info -->
+        <VerticalStackLayout Grid.Row="2" Spacing="10">
+            <Label x:Name="ScoreLabel"
+                   Text="Taps: 0"
+                   FontSize="24"
+                   HorizontalOptions="Center"/>
+            <Label x:Name="MessageLabel"
+                   Text="Tap the egg carefully!"
+                   FontSize="18"
+                   HorizontalOptions="Center"
+                   TextColor="Gray"/>
+
+            <!-- Progress Bar -->
+            <ProgressBar x:Name="ProgressBar"
+                         Progress="0"
+                         HeightRequest="10"
+                         Margin="20,10"
+                         BackgroundColor="LightGray"
+                         ProgressColor="Green"/>
+        </VerticalStackLayout>
+    </Grid>
+</ContentPage>

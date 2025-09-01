@@ -1,0 +1,62 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+Debug/
+Release/
+
+# Rider
+.idea/
+
+# Mac
+*.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# JetBrains Rider
+*.sln.iml
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Xamarin / MAUI specific
+**/bin/
+**/obj/
+*.xaml.g.cs
+*.xaml.cs
+*.g.cs
+
+# MAUI Android / iOS / MacCatalyst / Windows
+*.apk
+*.aab
+*.app
+*.ipa
+*.appx
+*.appxbundle
+*.msix
+*.msixbundle
+*.symbols.nupkg
+*.pdb
+*.dll
+*.so
+*.dylib
+
+# Rider / VS Code
+.vscode/
+
+# User secrets
+secrets.json
